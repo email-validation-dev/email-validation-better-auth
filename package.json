@@ -1,0 +1,50 @@
+{
+  "name": "@email-validation/better-auth",
+  "version": "1.1.1",
+  "description": "Stop Better Auth sign-ups with bad email addresses: a server plugin that checks a new user's address with your own email-validation.org API key, for email and password, magic link, email OTP and OAuth sign-ups.",
+  "keywords": [
+    "better-auth",
+    "better-auth-plugin",
+    "auth",
+    "signup",
+    "email",
+    "email-validation",
+    "email-verification",
+    "disposable-email"
+  ],
+  "homepage": "https://email-validation.org/docs/guides/better-auth/",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/email-validation-better-auth.d.ts",
+      "import": "./dist/email-validation-better-auth.js",
+      "default": "./dist/email-validation-better-auth.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "better-auth": "~1.7.25"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-better-auth.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
