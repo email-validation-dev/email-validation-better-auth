@@ -2,6 +2,11 @@
 
 All notable changes to `@email-validation/better-auth`. Semantic Versioning.
 
+## [1.1.2] - 2026-12-30
+
+- The README says that a sign-up handled twice is usually not charged again, no longer that it never is. Only the version
+  number changes in the code.
+
 ## [1.1.1] - 2026-12-24
 
 - Your server's log now says when addresses are not checked because of the API key or the credits, at most once an hour.

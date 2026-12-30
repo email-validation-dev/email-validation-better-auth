@@ -23,8 +23,8 @@
  * it. Our API key goes only to our API; redirects are never followed; nothing here logs an address or the key.
  */
 import type { BetterAuthPlugin } from 'better-auth';
-export declare const VERSION = "1.1.1";
-export declare const USER_AGENT = "email-validation-better-auth/1.1.1";
+export declare const VERSION = "1.1.2";
+export declare const USER_AGENT = "email-validation-better-auth/1.1.2";
 export declare const PLUGIN_ID = "email-validation";
 /** Our API's two hosts: `eu` has addresses validated in the EU and their results stored there (same keys and credits). */
 export declare const API_ORIGINS: Readonly<{

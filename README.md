@@ -38,7 +38,7 @@ Better Auth's documented hooks:
 
 **Not covered:** a user changing their address later (`/change-email`), and anything that writes user rows directly
 to the database without going through Better Auth. If a `before` hook runs more than once for one sign-up (a
-retried database transaction), the plugin reuses its first definite answer (below), so it is not charged again.
+retried database transaction), the plugin reuses its first definite answer (below), so it is usually not charged again.
 
 **With `disableSignUp`.** When the magic link or email OTP plugin has `disableSignUp: true`, no new user can come of
 a link or code, so nothing is checked before sending.

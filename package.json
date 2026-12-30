@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/better-auth",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Stop Better Auth sign-ups with bad email addresses: a server plugin that checks a new user's address with your own email-validation.org API key, for email and password, magic link, email OTP and OAuth sign-ups.",
   "keywords": [
     "better-auth",
