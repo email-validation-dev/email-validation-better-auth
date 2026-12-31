@@ -2,6 +2,10 @@
 
 All notable changes to `@email-validation/better-auth`. Semantic Versioning.
 
+## [1.1.3] - 2026-12-31
+
+- A few types are written on fewer lines. The code is the same: nothing to do if you have 1.1.2.
+
 ## [1.1.2] - 2026-12-30
 
 - The README says that a sign-up handled twice is usually not charged again, no longer that it never is. Only the version

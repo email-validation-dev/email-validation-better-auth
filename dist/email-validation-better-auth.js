@@ -22,7 +22,7 @@
 // OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 // SOFTWARE.
 import { APIError, createAuthMiddleware } from 'better-auth/api';
-export const VERSION = '1.1.2';
+export const VERSION = '1.1.3';
 export const USER_AGENT = `email-validation-better-auth/${VERSION}`;
 export const PLUGIN_ID = 'email-validation';
 /** Our API's two hosts: `eu` has addresses validated in the EU and their results stored there (same keys and credits). */
